@@ -1,0 +1,37 @@
+[project]
+name = "simpleapp"
+version = "0.1.0"
+description = "a simpel flask web app fro test"
+readme = "README.md"
+license = "BASD-3-Clause"
+license-files = ["LICENSE.txt"]
+maintainers = [{ name = "cqdxzn", email = "cqdxzn@gmail.com" }]
+classifiers = [
+
+]
+requires-python = ">=3.9"
+dependencies = [
+    "flask>=3.1.2"
+]
+
+[project.optional-dependencies]
+
+
+[dependency-groups]
+dev = [
+
+]
+docs = [
+
+]
+docs-auto = [
+
+]
+
+[project.urls]
+
+[project.scripts]
+simpleapp = "simpleapp.cli:main"
+
+
+[build-system]
